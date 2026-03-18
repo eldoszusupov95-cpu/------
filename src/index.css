@@ -1,0 +1,43 @@
+
+*, ::before, ::after {
+  box-sizing: border-box; margin: 0; padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+:root {
+  --bg:#f0f2f8; --card:#fff; --t1:#11131f; --t2:#616788; --t3:#adb3cc; --brd:#e2e5f0;
+  --y:#FFD000; --yd:#e6b800; --yt:#0a0b10;
+  --g:#1bc47d; --r:#ff4757; --b:#4361ee; --p:#7c3aed;
+  --nav:64px; --safe:env(safe-area-inset-bottom,0px);
+  --sh:0 2px 20px rgba(0,0,0,.09); --shl:0 10px 50px rgba(0,0,0,.16);
+}
+html, body, #root {
+  height:100%; width:100%;
+  font-family:'Outfit',sans-serif;
+  background:var(--bg); color:var(--t1);
+  overflow:hidden; -webkit-font-smoothing:antialiased;
+}
+/* Leaflet */
+.leaflet-control-attribution, .leaflet-control-zoom { display:none !important; }
+.leaflet-popup-content-wrapper {
+  background:#fff !important; border-radius:16px !important;
+  box-shadow:var(--shl) !important; padding:0 !important;
+  border:1.5px solid var(--brd) !important;
+}
+.leaflet-popup-content { margin:0 !important; padding:12px 14px !important; min-width:150px; }
+.leaflet-popup-tip { background:#fff !important; }
+.leaflet-popup-close-button { color:var(--t2)!important; top:7px!important; right:9px!important; font-size:18px!important; }
+::-webkit-scrollbar { width:3px; height:3px; }
+::-webkit-scrollbar-thumb { background:var(--brd); border-radius:2px; }
+@keyframes fadeUp   { from{opacity:0;transform:translateY(6px)} to{opacity:1;transform:none} }
+@keyframes spin     { to{transform:rotate(360deg)} }
+@keyframes blink    { 0%,100%{opacity:1} 50%{opacity:.2} }
+@keyframes bounce   { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
+@keyframes ringPulse{ 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.35;transform:scale(1.06)} }
+@keyframes radarExp { 0%{transform:scale(.25);opacity:.9} 100%{transform:scale(1);opacity:0} }
+@keyframes carOrbit {
+  0%  {transform:translate(-50%,-50%) rotate(0deg)   translateX(48px) rotate(0deg)}
+  100%{transform:translate(-50%,-50%) rotate(360deg) translateX(48px) rotate(-360deg)}
+}
+@keyframes dotPulse  { 0%,60%,100%{transform:translateY(0)} 30%{transform:translateY(-8px)} }
+@keyframes drvBounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+@keyframes slideUp   { from{transform:translateY(30px);opacity:0} to{transform:none;opacity:1} }
